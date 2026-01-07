@@ -2,8 +2,10 @@ import 'package:flutter/material.dart';
 
 
 class GamePage extends StatefulWidget {
+  final int userId;
   final bool isBot;
-  const GamePage({super.key,required this.isBot});
+  final int matchId;
+  const GamePage({super.key,required this.isBot,required this.userId,required this.matchId});
 
   @override
   State<GamePage> createState() => _GamePageState();
